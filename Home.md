@@ -1,4 +1,4 @@
- Abstract Base Class
+ 1. Abstract Base Class
 An abstract class is a class that cannot be instantiated. It typically contains at least one pure virtual function.
 
 
@@ -24,3 +24,14 @@ int main() {
     return 0;
 }
 
+
+2. Abstract Class
+An abstract class may contain both pure virtual functions (abstract methods) and concrete functions.
+
+cpp
+Copy code
+class AbstractClass {
+public:
+    virtual void show() = 0;  // Pure virtual function
+    void display() { cout << "Displaying Abstract Class" << endl; }
+};
